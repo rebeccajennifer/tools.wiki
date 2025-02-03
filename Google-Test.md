@@ -43,8 +43,8 @@ int main(int argc, char* argv[])
 
    ```bash
    # If Google Benchmark was built
-   benchmark-1.4.1/build/googletest/googlemock/gtest/libgtest.a
-   benchmark-1.4.1/build/googletest/googlemock/gtest/libgtest_main.a
+   benchmark/build/googletest/googlemock/gtest/libgtest.a
+   benchmark/build/googletest/googlemock/gtest/libgtest_main.a
 
    # If Google Test was built without Google Benchmark
    googletest-release-1.8.1/build/googlemock/gtest/libgtest.a
@@ -61,7 +61,7 @@ int main(int argc, char* argv[])
 
    ```bash
    # If Google Benchmark was built
-   benchmark-1.4.1/googletest/googletest/include/gtest/gtest.h
+   benchmark/googletest/googletest/include/gtest/gtest.h
 
    # If Google Test was built without Google Benchmark
    googletest-release-1.8.1/googletest/include/gtest/gtest.h
