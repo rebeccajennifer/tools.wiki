@@ -28,10 +28,12 @@ int main(int argc, char* argv[])
 
 ## Build and Run Program
 
-1. Note the location of the Google Test libraries, though `libgtest_main.a` is not used in this example:
+1. Note the location of the Google Test libraries, though only `libgtest.a` is used in this example.
 
    - `libgtest.a`
    - `libgtest_main.a`
+   - `libgmock.a`
+   - 'libgmock_main.a`
 
    **Note:** This location should have been noted when building the Google Test libraries. Use `find` in the Google Benchmark or Google Test directory to locate.
 
@@ -43,12 +45,10 @@ int main(int argc, char* argv[])
 
    ```bash
    # If Google Benchmark was built
-   benchmark/build/googletest/googlemock/gtest/libgtest.a
-   benchmark/build/googletest/googlemock/gtest/libgtest_main.a
+   benchmark/build/lib/libgtest.a
 
    # If Google Test was built without Google Benchmark
-   googletest-release-1.8.1/build/googlemock/gtest/libgtest.a
-   googletest-release-1.8.1/build/googlemock/gtest/libgtest_main.a
+   googletest/build/googlemock/gtest/libgtest.a
    ```
 
 1. Note the location of `gtest/gtest.h`, the parent of the `gtest` directory that contains `gtest.h`. Use `find` in the Google Benchmark or Google Test directory.
@@ -64,20 +64,32 @@ int main(int argc, char* argv[])
    benchmark/googletest/googletest/include/gtest/gtest.h
 
    # If Google Test was built without Google Benchmark
-   googletest-release-1.8.1/googletest/include/gtest/gtest.h
+   googletest/include/gtest/gtest.h
    ```
 
 1. For simplification of the build commands, save the relevant directory paths to environment variables.
 
    ```bash
-   # Path to Google Test built libraries
-   export GTEST_LIB=<path>/<to>/<libgtest.a>
+   # Path to directory containing libgtest.a
+   export GTEST_LIB=<path>/<to>/<libgtest.a>/<parent directory>
 
    # Path to include directory of gtest/gtest.h
-   export GTEST_H=<gtest/gtest.h>/<parent>
+   export GTEST_H=<path>/<to>/<gtest directory>/<parent directory>
    ```
 
    For example, if `gtest.h` was found in
+
+   ```bash
+   <path to benchmark>/googletest/googletest/include/gtest/gtest.h
+   ```
+
+   Then the `$GTEST_H` environment variable should be set to:
+
+   ```bash
+   export GTEST_H=<path to benchmark>/googletest/googletest/include/
+   ```
+
+   Similarly, if `libgtest.a` was found in
 
    ```bash
    <path to benchmark>/googletest/googletest/include/gtest/gtest.h
