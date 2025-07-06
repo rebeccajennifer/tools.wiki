@@ -42,12 +42,18 @@ def test_str_hex2int_mix_caps_with_0x():
 ### Command
 
 ```bash
-python -m path/to/test_utils.py
+# Run tests in one file
+python -m path/to/test/test_utils.py
+
+# Run all tests in test directory
+python -m path/to/test
 ```
 
 ### Output
 
 #### Passing Output
+
+Run tests in one file:
 ```
 ========================= test session starts ==========================
 platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
@@ -57,6 +63,20 @@ collected 2 items
 test/test_utils.py ..                                            [100%]
 
 ========================== 2 passed in 0.01s ===========================
+```
+
+Run tests in multiple files:
+
+```
+========================= test session starts ==========================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+rootdir: /home/flux/git/setup-files/color-scheme-creator
+collected 3 items                                                      
+
+test/test_rgb_color.py .                                         [ 33%]
+test/test_utils.py ..                                            [100%]
+
+========================== 3 passed in 0.01s ===========================
 ```
 
 #### Failing Output
