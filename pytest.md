@@ -47,6 +47,10 @@ python -m path/to/test/test_utils.py
 
 # Run all tests in test directory
 python -m path/to/test
+
+# Call pytest directly
+pytest path/to/test/test_utils.py
+pytest path/to/test
 ```
 
 ### Output
@@ -67,13 +71,13 @@ test/test_utils.py ..                                            [100%]
 
 Run tests in multiple files:
 
-```
+```bash
 ========================= test session starts ==========================
 platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
 rootdir: /home/flux/git/setup-files/color-scheme-creator
 collected 3 items                                                      
 
-test/test_rgb_color.py .                                         [ 33%]
+test/test_rgb_color.py .                                         [ 33%] # <--- 33% of total tests passed
 test/test_utils.py ..                                            [100%]
 
 ========================== 3 passed in 0.01s ===========================
