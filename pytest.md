@@ -42,13 +42,6 @@ def test_str_hex2int_mix_caps_with_0x():
 ### Command
 
 ```bash
-# Run tests in one file
-python -m path/to/test/test_utils.py
-
-# Run all tests in test directory
-python -m path/to/test
-
-# Call pytest directly
 pytest path/to/test/test_utils.py
 pytest path/to/test
 ```
