@@ -39,14 +39,14 @@ digraph TopLevel
 {
   // Create nodes
   system_a
-  [   shape = rectangle
-    , label = "System A"
-    , URL   = "system-a.svg" // Links this node to another page
+  [ shape = rectangle
+  , label = "System A"
+  , URL   = "system-a.svg" // Links this node to another page
   ]
 
   system_b
-  [   shape = rectangle
-    , label = "System B"
+  [ shape = rectangle
+  , label = "System B"
   ]
 
   // Connect nodes
@@ -61,22 +61,28 @@ digraph SystemA
 {
   // Create nodes
   top_level
-  [   shape = rectangle
-    , label = "Top Level"
-    , URL   = "top-level.svg"
+  [ shape = rectangle
+  , label = "Top Level"
+  , URL   = "top-level.svg"
   ]
 
   system_a_0
-  [   shape = rectangle
-    , label = "Sub System A.0"
+  [ shape = rectangle
+  , label = "Sub System A.0"
   ]
 
   system_a_1
-  [   shape = rectangle
-    , label = "Sub System A.1"
+  [ shape = rectangle
+  , label = "Sub System A.1"
   ]
 
   // Connect nodes
   system_a_0 -> system_a_1
 }
-`
+```
+
+I wrote this note somewhere but I don't know what it means:
+
+```
+a -> b [headlabel="*", taillabel="1"]
+```
